@@ -32,17 +32,6 @@
 
 ---
 
-## 🎖️ Badges
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=vkenji&show_icons=true&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vkenji&layout=compact&hide_border=true" height="160" />
-</p>
-
----
-
-## 🎖️ Badges
-
 **Product-Focused Technologist | Full-Stack Engineer | Product Manager**
 
 I build digital products end-to-end. From shaping user problems and designing flows to engineering scalable, maintainable systems. I thrive in fast-paced startup environments and love translating real user needs into clean, high-performing solutions.
