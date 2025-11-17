@@ -30,12 +30,6 @@
 
 </div>
 
-### 🔥 Streak Stats
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com/?user=vkenji&hide_border=true&theme=tokyonight" height="160" />
-</p>
-
 ---
 
 ## 🎖️ Badges
