@@ -4,32 +4,6 @@
 
 # Hi, I'm Valentinus Kenji 👋
 
-## 📊 GitHub Stats
-
-<!-- Dark/Light Mode Auto Stats -->
-
-<div align="left">
-
-<!-- Light Mode -->
-
-<a href="#" align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=vkenji&show_icons=true&hide_border=true#gh-light-mode-only" height="160" />
-</a>
-<a href="#" align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vkenji&layout=compact&hide_border=true#gh-light-mode-only" height="160" />
-</a>
-
-<!-- Dark Mode -->
-
-<a href="#" align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=vkenji&show_icons=true&hide_border=true&theme=tokyonight#gh-dark-mode-only" height="160" />
-</a>
-<a href="#" align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vkenji&layout=compact&hide_border=true&theme=tokyonight#gh-dark-mode-only" height="160" />
-</a>
-
-</div>
-
 ---
 
 **Product-Focused Technologist | Full-Stack Engineer | Product Manager**
