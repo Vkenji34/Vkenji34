@@ -48,7 +48,7 @@ Building a platform for creators in Indonesia to monetize without relying solely
 
 ## 📫 Connect With Me
 
-* **Portfolio:** [https://vkenji.site](https://vkenji.site)
+* **Portfolio:** [https://valentinusk.space](https://valentinusk.space)
 * **LinkedIn:** [https://linkedin.com/in/valentinus-kenji](https://linkedin.com/in/valentinus-kenji)
 * **Email:** [valentinuskenji34@gmail.com](mailto:valentinuskenji34@gmail.com)
 
